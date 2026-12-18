@@ -1,0 +1,77 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Luís Otávio",
+        "curso": "Treino A",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Peito",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas":1
+            },
+            {
+                "nome": "Triceps",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas":1 
+            },
+            {
+                "nome": "Ombro",
+                "nota1": 10,
+                "nota2": 4,
+                "faltas":1
+            }
+        ]
+    },
+    {
+        "matricula": "2026002",
+        "senha": "654321",
+        "nome": "Luís Otávio",
+        "curso": "Treino B",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Costa",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas": 6 
+            },
+            {
+                "nome": "Biceps",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas": 2 
+            },
+            {
+                "nome": "Antebraco e trapezio",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas": 4 
+            }
+        ]
+    },
+    {
+        "matricula": "2026003",
+        "senha": "abc123",
+        "nome": "Luís Otávio",
+        "curso": "Treino C",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Posterior",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas": 2
+            },
+            {
+                "nome": "Quadriceps",
+                "nota1": 16,
+                "nota2": 4,
+                "faltas": 2
+            }
+        ]
+    }
+]
